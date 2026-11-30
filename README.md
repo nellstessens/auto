@@ -10,6 +10,7 @@ De aansluiting tussen Aarduino Uno en de auto zijn:
 - IN3 -	D10	
 - IN4 -	D11	
 - GND -	GND
+- 5V - 5V
 
 code: 
 int ENA = 5;
