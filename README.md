@@ -70,6 +70,7 @@ void loop() {
 
 Aansluiten van de H-brug:
 (Als je het kleine wieltje van je weghoudt)
+
 -RECHTSE WIEL-
 Sluit de draad van de plus-pool van het rechtse wiel aan aan OUT 3 van de H-brug (L298N).
 Sluit de draad van de min-pool van  het rechtse wiel aan aan OUT 4 van de H-brug (L298N).
