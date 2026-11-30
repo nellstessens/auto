@@ -1,5 +1,5 @@
 #  zelfrijdende auto
-In dit project gaan we een zelfrijdende auto bouwen. Dit gaat gebeuren door Nell Stessens (scrum master), Lotte De Bont en Jill Slegers.
+In dit project gaan we een zelfrijdende auto bouwen. Dit gaat gebeuren door Nell Stessens (scrum master), Lotte De Bont en Jill Slegers, Ryan Vanpachtenbeke, Vira Shcherbyna.
 
 De aansluiting tussen Aarduino Uno en de auto zijn:
 - L298N -	Arduino Uno	
